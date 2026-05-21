@@ -1,17 +1,11 @@
-import sys
-from PyQt5.QtWidgets import QApplication
+"""
+Emotional Sound Producer — Entry Point.
 
-from src.gui import EmotionSynthGUI
+Launches the Tkinter GUI for emotion-based sound synthesis.
+All logic is organized in the `emotional_sound_producer` package.
+"""
 
-
-def main():
-    app = QApplication(sys.argv)
-
-    window = EmotionSynthGUI()
-    window.show()
-
-    sys.exit(app.exec_())
-
+from emotional_sound_producer.gui import launch_gui
 
 if __name__ == "__main__":
-    main()
+    launch_gui()
